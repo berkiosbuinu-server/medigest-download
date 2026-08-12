@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Activez votre abonnement MedigestPro."
+    >
+
+    <title>
+        Activer mon abonnement — MedigestPro
+    </title>
+
+    <link
+        rel="icon"
+        href="assets/logo.svg"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/activation.css"
+    >
+
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <div class="container header-inner">
+
+        <a
+            href="index.html"
+            class="brand"
+        >
+
+            <img
+                src="assets/logo.svg"
+                alt="MedigestPro"
+                class="brand-logo"
+            >
+
+            <span>
+                MedigestPro
+            </span>
+
+        </a>
+
+
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+
+
+        <nav class="main-nav">
+
+            <a href="index.html">
+                Accueil
+            </a>
+
+            <a href="downloads.html">
+                Téléchargements
+            </a>
+
+            <a
+                href="activate.html"
+                class="active"
+            >
+                Activer
+            </a>
+
+            <a
+                href="#"
+                data-whatsapp="activation"
+            >
+                WhatsApp
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main class="activation-page">
+
+    <div class="container">
+
+        <div class="activation-wrapper">
+
+
+            <div class="activation-intro">
+
+                <span class="eyebrow">
+                    ABONNEMENT MEDIGESTPRO
+                </span>
+
+                <h1>
+                    Activez votre abonnement
+                </h1>
+
+                <p>
+                    Entrez les informations associées
+                    à votre abonnement MedigestPro.
+                </p>
+
+            </div>
+
+
+            <div class="activation-card">
+
+                <form
+                    id="activation-form"
+                    novalidate
+                >
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Adresse email
+                        </label>
+
+                        <input
+                            id="email"
+                            name="email"
+                            type="email"
+                            autocomplete="email"
+                            placeholder="vous@exemple.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="activation-code">
+                            Code d'activation
+                        </label>
+
+                        <input
+                            id="activation-code"
+                            name="activation-code"
+                            type="text"
+                            autocomplete="off"
+                            placeholder="XXXX-XXXX-XXXX"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div
+                        id="activation-error"
+                        class="alert alert-error"
+                        hidden
+                    ></div>
+
+
+                    <div
+                        id="activation-success"
+                        class="alert alert-success"
+                        hidden
+                    ></div>
+
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary btn-full"
+                    >
+                        Activer mon abonnement
+                    </button>
+
+                </form>
+
+
+                <div class="activation-help">
+
+                    <span>
+                        Vous rencontrez un problème ?
+                    </span>
+
+                    <a
+                        href="#"
+                        data-whatsapp="activation"
+                    >
+                        💬 Contacter le support WhatsApp
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<footer class="site-footer">
+
+    <div class="container footer-bottom">
+
+        © <span data-current-year></span>
+        MedigestPro. Tous droits réservés.
+
+    </div>
+
+</footer>
+
+
+<a
+    href="#"
+    data-whatsapp="activation"
+    class="whatsapp-floating"
+    aria-label="Contacter MedigestPro sur WhatsApp"
+>
+    💬
+</a>
+
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/activation.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+
+</html>

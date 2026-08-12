@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Télécharger MedigestPro
+    </title>
+
+    <link
+        rel="icon"
+        href="assets/logo.svg"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <div class="container header-inner">
+
+        <a
+            href="index.html"
+            class="brand"
+        >
+
+            <img
+                src="assets/logo.svg"
+                alt="MedigestPro"
+                class="brand-logo"
+            >
+
+            <span>
+                MedigestPro
+            </span>
+
+        </a>
+
+
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+
+
+        <nav class="main-nav">
+
+            <a href="index.html">
+                Accueil
+            </a>
+
+            <a
+                href="downloads.html"
+                class="active"
+            >
+                Téléchargements
+            </a>
+
+            <a href="activate.html">
+                Activation
+            </a>
+
+            <a
+                href="#"
+                data-whatsapp="download"
+            >
+                WhatsApp
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main>
+
+<section class="page-header">
+
+    <div class="container">
+
+        <span class="eyebrow">
+            TÉLÉCHARGEMENTS
+        </span>
+
+        <h1>
+            Télécharger MedigestPro
+        </h1>
+
+        <p>
+            Choisissez la plateforme que vous utilisez.
+        </p>
+
+        <p>
+            Version :
+            <strong data-release-version>
+                Chargement...
+            </strong>
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="platforms">
+
+    <div class="container">
+
+        <div
+            class="download-error"
+            data-download-error
+            hidden
+        >
+            Impossible de récupérer la dernière
+            version. Veuillez réessayer plus tard.
+        </div>
+
+
+        <div class="platform-grid">
+
+
+            <article class="platform-card">
+
+                <div class="platform-icon">
+
+                    <img
+                        src="assets/android.svg"
+                        alt="Android"
+                    >
+
+                </div>
+
+                <h2>
+                    Android
+                </h2>
+
+                <p>
+                    Pour smartphones et tablettes Android.
+                </p>
+
+                <a
+                    href="#"
+                    data-download="android"
+                    class="btn btn-primary"
+                >
+                    Télécharger APK
+                </a>
+
+            </article>
+
+
+            <article class="platform-card">
+
+                <div class="platform-icon">
+
+                    <img
+                        src="assets/windows.svg"
+                        alt="Windows"
+                    >
+
+                </div>
+
+                <h2>
+                    Windows
+                </h2>
+
+                <p>
+                    Pour ordinateurs Windows.
+                </p>
+
+                <a
+                    href="#"
+                    data-download="windows"
+                    class="btn btn-primary"
+                >
+                    Télécharger
+                </a>
+
+            </article>
+
+
+            <article class="platform-card">
+
+                <div class="platform-icon">
+
+                    <img
+                        src="assets/web.svg"
+                        alt="Web"
+                    >
+
+                </div>
+
+                <h2>
+                    Web
+                </h2>
+
+                <p>
+                    Aucune installation nécessaire.
+                </p>
+
+                <a
+                    href="https://medigestpro.net"
+                    class="btn btn-primary"
+                >
+                    Ouvrir l'application Web
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="support">
+
+    <div class="container support-card">
+
+        <div>
+
+            <h2>
+                Besoin d'aide ?
+            </h2>
+
+            <p>
+                Notre équipe peut vous aider pour
+                l'installation et l'activation.
+            </p>
+
+        </div>
+
+        <a
+            href="#"
+            data-whatsapp="download"
+            class="btn btn-whatsapp"
+        >
+            💬 WhatsApp
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<footer class="site-footer">
+
+    <div class="container footer-bottom">
+
+        © <span data-current-year></span>
+        MedigestPro. Tous droits réservés.
+
+    </div>
+
+</footer>
+
+
+<a
+    href="#"
+    data-whatsapp="download"
+    class="whatsapp-floating"
+    aria-label="Contacter MedigestPro sur WhatsApp"
+>
+    💬
+</a>
+
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/downloads.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+
+</html>
